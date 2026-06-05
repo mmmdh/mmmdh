@@ -5,7 +5,7 @@
 -->
 
 <h1 align="center">
-  你好，我是 <a href="https://github.com/mmmdh">YOUR_NAME</a> 👋
+  你好，我是 <a href="https://github.com/mmmdh">mdh</a> 👋
 </h1>
 
 <p align="center">
@@ -42,13 +42,14 @@
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
 
-### 后端
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+### 图形学 / 计算
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![计算机图形学](https://img.shields.io/badge/计算机图形学-Computer_Graphics-FF6F61?style=flat)
+![网格算法](https://img.shields.io/badge/网格算法-Mesh_Algorithms-6A5ACD?style=flat)
+![几何处理](https://img.shields.io/badge/几何处理-Geometry_Processing-2E8B57?style=flat)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat&logo=opengl&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=flat&logo=vulkan&logoColor=white)
+![线性代数](https://img.shields.io/badge/数值计算-Linear_Algebra-555555?style=flat)
 
 ### 游戏开发
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat&logo=unrealengine&logoColor=white)
